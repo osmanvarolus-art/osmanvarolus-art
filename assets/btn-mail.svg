@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="54" viewBox="0 0 224 54" role="img" aria-label="Email Osman Varol">
+  <defs>
+    <linearGradient id="btn-bg-email" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141e2b"/>
+      <stop offset="100%" stop-color="#0e151f"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="222" height="52" rx="12" fill="url(#btn-bg-email)" stroke="#263649" stroke-width="1.2"/>
+  <rect x="1" y="11" width="3.5" height="32" rx="1.75" fill="#10b981"/>
+  <g transform="translate(18, 15)">
+    <rect x="2" y="4.5" width="20" height="15" rx="2.5" fill="none" stroke="#10b981" stroke-width="1.8"/><path d="M3.5 6.5 L12 13 L20.5 6.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="54" y="25" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Email</text>
+  <text x="54" y="41" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">osmanvarol@protonmail</text>
+  <text x="206" y="32" text-anchor="end" fill="#10b981" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="14" font-weight="700">→</text>
+</svg>

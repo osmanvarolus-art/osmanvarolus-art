@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-label="Most used programming languages">
+  <defs>
+    <linearGradient id="bg-langs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f151d"/>
+      <stop offset="100%" stop-color="#0c1118"/>
+    </linearGradient>
+    <clipPath id="lang-bar-clip">
+      <rect x="32" y="62" width="1136" height="16" rx="8"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="262" rx="14" fill="url(#bg-langs)" stroke="#243244" stroke-width="1.2"/>
+  <circle cx="38" cy="30" r="4.5" fill="#f59e0b"/>
+  <text x="52" y="34" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.1">LANGUAGE FOOTPRINT · ORIGINAL PUBLIC CODE</text>
+  <text x="1168" y="34" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">9 ORIGINAL PUBLIC REPOS · 1.43 MB INDEXED</text>
+  <rect x="32" y="62" width="1136" height="16" rx="8" fill="#1e293b"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="32.0" y="62" width="418.9" height="16" fill="#f59e0b"/>    <rect x="450.9" y="62" width="377.9" height="16" fill="#fb7185"/>    <rect x="828.8" y="62" width="309.6" height="16" fill="#38bdf8"/>    <rect x="1138.4" y="62" width="14.8" height="16" fill="#fbbf24"/>    <rect x="1153.2" y="62" width="12.5" height="16" fill="#a78bfa"/>    <rect x="1165.7" y="62" width="2.3" height="16" fill="#10b981"/>
+  </g>
+  <g transform="translate(32, 98)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#f59e0b"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Python</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">36.8%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="88.3" height="5" rx="2.5" fill="#f59e0b"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">525.3 KB</text>
+  </g>  <g transform="translate(320, 98)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#fb7185"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">HTML</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">33.2%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="79.7" height="5" rx="2.5" fill="#fb7185"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">474.1 KB</text>
+  </g>  <g transform="translate(608, 98)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#38bdf8"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">TypeScript</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">27.2%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="65.3" height="5" rx="2.5" fill="#38bdf8"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">388.3 KB</text>
+  </g>  <g transform="translate(896, 98)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#fbbf24"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">JavaScript</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">1.3%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="6.0" height="5" rx="2.5" fill="#fbbf24"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">19.2 KB</text>
+  </g>  <g transform="translate(32, 176)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#a78bfa"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">CSS</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">1.1%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="6.0" height="5" rx="2.5" fill="#a78bfa"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">16.1 KB</text>
+  </g>  <g transform="translate(320, 176)">
+    <rect x="0" y="0" width="272" height="64" rx="9" fill="#131c27" stroke="#223042" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#10b981"/>
+    <text x="31" y="26" fill="#f1f5f9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Shell</text>
+    <text x="258" y="26" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">0.2%</text>
+    <rect x="16" y="40" width="240" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="40" width="6.0" height="5" rx="2.5" fill="#10b981"/>
+    <text x="258" y="57" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">3.0 KB</text>
+  </g>
+</svg>

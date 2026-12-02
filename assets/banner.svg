@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Osman Varol — Strategic Procurement and Gated Agentic AI Systems">
+  <defs>
+    <linearGradient id="banner-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1722"/>
+      <stop offset="55%" stop-color="#0d141e"/>
+      <stop offset="100%" stop-color="#0a1018"/>
+    </linearGradient>
+    <radialGradient id="glow-amber" cx="14%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="84%" cy="76%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.42"/>
+    </pattern>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="52%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#banner-bg)" stroke="#243244" stroke-width="1.4"/>
+  <rect x="2" y="2" width="1196" height="336" rx="17" fill="url(#grid-dots)"/>
+  <rect x="2" y="2" width="1196" height="336" rx="17" fill="url(#glow-amber)"/>
+  <rect x="2" y="2" width="1196" height="336" rx="17" fill="url(#glow-emerald)"/>
+
+  <!-- Top architectural hairline accent -->
+  <rect x="44" y="24" width="1112" height="2" rx="1" fill="url(#accent-bar)" opacity="0.85"/>
+
+  <!-- Corner registration ticks -->
+  <path d="M 20 34 L 20 20 L 34 20" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <path d="M 1180 34 L 1180 20 L 1166 20" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <path d="M 20 306 L 20 320 L 34 320" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <path d="M 1180 306 L 1180 320 L 1166 320" fill="none" stroke="#475569" stroke-width="1.4"/>
+
+  <!-- Left Identity Block -->
+  <g transform="translate(48, 52)">
+    <!-- Status eyebrow pill -->
+    <rect x="0" y="0" width="328" height="28" rx="14" fill="#131e2b" stroke="#26384d" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4.2" fill="#10b981"/>
+    <text x="29" y="18" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.1">EXECUTOR != EVALUATOR · BELGIUM</text>
+
+    <!-- Main Name -->
+    <text x="0" y="96" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8">Osman Varol</text>
+
+    <!-- Positioning Headline -->
+    <text x="2" y="138" fill="#fbbf24" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="21" font-weight="600">Strategic Procurement &amp; Gated Agentic AI Systems</text>
+
+    <!-- Subline -->
+    <text x="2" y="172" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Deterministic Verification  ·  Operational Intelligence  ·  Local-First Tooling</text>
+
+    <!-- Bottom signature metadata tags -->
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="194" height="32" rx="8" fill="#121b26" stroke="#223143" stroke-width="1"/>
+      <text x="14" y="20" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5">GATE:</text>
+      <text x="58" y="20" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">BWRAP + SEALS</text>
+
+      <rect x="208" y="0" width="214" height="32" rx="8" fill="#121b26" stroke="#223143" stroke-width="1"/>
+      <text x="222" y="20" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5">FOCUS:</text>
+      <text x="274" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">EVIDENCE-DRIVEN</text>
+
+      <rect x="436" y="0" width="186" height="32" rx="8" fill="#121b26" stroke="#223143" stroke-width="1"/>
+      <text x="450" y="20" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5">HANDLE:</text>
+      <text x="510" y="20" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600">@osmanvarolus-art</text>
+    </g>
+  </g>
+
+  <!-- Right Architectural Schematic Panel: Gated Verification Loop -->
+  <g transform="translate(768, 52)">
+    <rect x="0" y="0" width="384" height="240" rx="14" fill="#0d141d" stroke="#243345" stroke-width="1.2"/>
+    <rect x="0" y="0" width="384" height="34" rx="14" fill="#141f2d"/>
+    <rect x="0" y="20" width="384" height="14" fill="#141f2d"/>
+    <line x1="0" y1="34" x2="384" y2="34" stroke="#243345" stroke-width="1"/>
+
+    <!-- Window chrome dots + label -->
+    <circle cx="18" cy="17" r="4" fill="#475569"/>
+    <circle cx="32" cy="17" r="4" fill="#475569"/>
+    <circle cx="46" cy="17" r="4" fill="#10b981"/>
+    <text x="64" y="21" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">GATED VERIFICATION PIPELINE</text>
+
+    <!-- 4 Pipeline Steps -->
+    <!-- Step 1 -->
+    <rect x="20" y="50" width="160" height="58" rx="9" fill="#131d29" stroke="#2b3c52" stroke-width="1"/>
+    <rect x="20" y="58" width="3" height="42" rx="1.5" fill="#f59e0b"/>
+    <text x="34" y="72" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">01 · PROPOSE</text>
+    <text x="34" y="92" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12">Agent drafts diff</text>
+
+    <!-- Arrow 1->2 -->
+    <line x1="180" y1="79" x2="202" y2="79" stroke="#475569" stroke-width="1.5"/>
+    <polygon points="200,75 206,79 200,83" fill="#64748b"/>
+
+    <!-- Step 2 -->
+    <rect x="206" y="50" width="158" height="58" rx="9" fill="#131d29" stroke="#2b3c52" stroke-width="1"/>
+    <rect x="206" y="58" width="3" height="42" rx="1.5" fill="#38bdf8"/>
+    <text x="220" y="72" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">02 · SANDBOX</text>
+    <text x="220" y="92" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12">Isolated bwrap run</text>
+
+    <!-- Vertical connector 2->3 -->
+    <line x1="285" y1="108" x2="285" y2="128" stroke="#475569" stroke-width="1.5"/>
+    <polygon points="281,126 285,132 289,126" fill="#64748b"/>
+
+    <!-- Step 3 -->
+    <rect x="206" y="132" width="158" height="58" rx="9" fill="#131d29" stroke="#2b3c52" stroke-width="1"/>
+    <rect x="206" y="140" width="3" height="42" rx="1.5" fill="#10b981"/>
+    <text x="220" y="154" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">03 · EVALUATE</text>
+    <text x="220" y="174" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12">Independent audit</text>
+
+    <!-- Arrow 3->4 -->
+    <line x1="206" y1="161" x2="184" y2="161" stroke="#475569" stroke-width="1.5"/>
+    <polygon points="186,157 180,161 186,165" fill="#64748b"/>
+
+    <!-- Step 4 -->
+    <rect x="20" y="132" width="160" height="58" rx="9" fill="#11221e" stroke="#1e5143" stroke-width="1.1"/>
+    <rect x="20" y="140" width="3" height="42" rx="1.5" fill="#10b981"/>
+    <text x="34" y="154" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">04 · SEALED</text>
+    <text x="34" y="174" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Receipt + rollback</text>
+
+    <!-- Bottom status strip -->
+    <line x1="20" y1="204" x2="364" y2="204" stroke="#1e2a39" stroke-width="1"/>
+    <circle cx="28" cy="222" r="3.5" fill="#10b981"/>
+    <text x="40" y="226" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">VERDICT: DETERMINISTIC</text>
+    <text x="364" y="226" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">GATE ACTIVE</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" role="img" aria-label="Technical stack and engineering toolbox">
+  <defs>
+    <linearGradient id="bg-stack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f151d"/>
+      <stop offset="100%" stop-color="#0b1017"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="320" rx="14" fill="url(#bg-stack)" stroke="#243244" stroke-width="1.2"/>
+  <g transform="translate(27, 22)">
+    <rect x="0" y="0" width="370" height="278" rx="12" fill="#131c27" stroke="#223143" stroke-width="1"/>
+    <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#f59e0b"/>
+    <text x="16" y="32" fill="#f59e0b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0">CORE SYSTEMS &amp; RUNTIME</text>
+    <rect x="14" y="52" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="75" r="3.5" fill="#f59e0b"/>
+    <text x="40" y="71" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Python</text>
+    <text x="40" y="88" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Automation, evaluators &amp; data pipelines</text>    <rect x="14" y="106" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="129" r="3.5" fill="#f59e0b"/>
+    <text x="40" y="125" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SQLite</text>
+    <text x="40" y="142" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Failure memory &amp; local state ledgers</text>    <rect x="14" y="160" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="183" r="3.5" fill="#f59e0b"/>
+    <text x="40" y="179" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Linux / Hyprland</text>
+    <text x="40" y="196" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Primary engineering workstation</text>    <rect x="14" y="214" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="237" r="3.5" fill="#f59e0b"/>
+    <text x="40" y="233" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Git Worktrees</text>
+    <text x="40" y="250" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Parallel isolated agent branches</text>
+  </g>  <g transform="translate(415, 22)">
+    <rect x="0" y="0" width="370" height="278" rx="12" fill="#131c27" stroke="#223143" stroke-width="1"/>
+    <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#10b981"/>
+    <text x="16" y="32" fill="#10b981" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0">ISOLATION &amp; VERIFICATION</text>
+    <rect x="14" y="52" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="75" r="3.5" fill="#10b981"/>
+    <text x="40" y="71" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Bubblewrap (bwrap)</text>
+    <text x="40" y="88" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Unprivileged execution sandboxes</text>    <rect x="14" y="106" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="129" r="3.5" fill="#10b981"/>
+    <text x="40" y="125" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Playwright</text>
+    <text x="40" y="142" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Deterministic UI &amp; browser verification</text>    <rect x="14" y="160" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="183" r="3.5" fill="#10b981"/>
+    <text x="40" y="179" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">GitHub Actions</text>
+    <text x="40" y="196" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Automated stats &amp; CI verification</text>    <rect x="14" y="214" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="237" r="3.5" fill="#10b981"/>
+    <text x="40" y="233" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Evidence Receipts</text>
+    <text x="40" y="250" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Checksums, manifests &amp; clean undo</text>
+  </g>  <g transform="translate(803, 22)">
+    <rect x="0" y="0" width="370" height="278" rx="12" fill="#131c27" stroke="#223143" stroke-width="1"/>
+    <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#38bdf8"/>
+    <text x="16" y="32" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0">AI, WEB &amp; OPERATIONS</text>
+    <rect x="14" y="52" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="75" r="3.5" fill="#38bdf8"/>
+    <text x="40" y="71" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Local LLMs / Routing</text>
+    <text x="40" y="88" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Multi-model routing &amp; edge inference</text>    <rect x="14" y="106" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="129" r="3.5" fill="#38bdf8"/>
+    <text x="40" y="125" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Three.js / Web</text>
+    <text x="40" y="142" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Single-file HTML &amp; interactive visuals</text>    <rect x="14" y="160" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="183" r="3.5" fill="#38bdf8"/>
+    <text x="40" y="179" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Odoo / ERP Analytics</text>
+    <text x="40" y="196" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Procurement &amp; margin intelligence</text>    <rect x="14" y="214" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <circle cx="28" cy="237" r="3.5" fill="#38bdf8"/>
+    <text x="40" y="233" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Graph Reconciliation</text>
+    <text x="40" y="250" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Record linkage &amp; anomaly detection</text>
+  </g>
+</svg>
