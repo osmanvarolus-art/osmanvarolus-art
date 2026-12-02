@@ -11,9 +11,9 @@
     <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#f59e0b"/>
     <text x="20" y="30" fill="#f59e0b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">PILLAR 01</text>
     <text x="20" y="56" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Models Propose, Gates Decide</text>
-    <text x="20" y="86" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">LLMs generate plans and diffs; deterministic</text>
-    <text x="20" y="106" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">seals, schemas, and automated checks hold</text>
-    <text x="20" y="126" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">sole authority over what actually ships.</text>
+    <text x="20" y="86" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">Workflow: models propose diffs in isolated</text>
+    <text x="20" y="106" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">bwrap sandboxes; deterministic checks and an</text>
+    <text x="20" y="126" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">independent evaluator review before merge.</text>
   </g>  <g transform="translate(415, 24)">
     <rect x="0" y="0" width="370" height="148" rx="11" fill="#131c27" stroke="#223143" stroke-width="1"/>
     <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#10b981"/>
@@ -27,8 +27,8 @@
     <rect x="0" y="0" width="370" height="3" rx="1.5" fill="#38bdf8"/>
     <text x="20" y="30" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">PILLAR 03</text>
     <text x="20" y="56" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Reversible Delivery &amp; Evidence Receipts</text>
-    <text x="20" y="86" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">Every change lands with machine-verifiable</text>
-    <text x="20" y="106" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">receipts, checksums, and a one-command undo</text>
-    <text x="20" y="126" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">path — never unverified claims.</text>
+    <text x="20" y="86" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">Target standard: land changes with machine-</text>
+    <text x="20" y="106" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">verifiable receipts, checksums, and one-command</text>
+    <text x="20" y="126" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">rollback rather than unverified claims.</text>
   </g>
 </svg>

@@ -29,6 +29,6 @@
     <circle cx="31" cy="31" r="3.5" fill="#38bdf8"/>
     <text x="42" y="35" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">ACTIVE TRACK 03</text>
     <text x="168" y="27" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Deterministic Verification &amp; Lightweight Developer Tooling</text>
-    <text x="168" y="48" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">Shipping zero-bloat single-file browser utilities, release gates, reverse-engineering harnesses, and compact local LLM benchmarks.</text>
+    <text x="168" y="48" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13">Shipping zero-bloat single-file browser utilities and release gates.</text>
   </g>
 </svg>

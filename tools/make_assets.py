@@ -160,8 +160,7 @@ def make_banner() -> str:
     <!-- Bottom status strip -->
     <line x1="20" y1="204" x2="364" y2="204" stroke="#1e2a39" stroke-width="1"/>
     <circle cx="28" cy="222" r="3.5" fill="{EMERALD}"/>
-    <text x="40" y="226" fill="{TEXT_MUTED}" font-family="{FONT_MONO}" font-size="10.5">VERDICT: DETERMINISTIC</text>
-    <text x="364" y="226" text-anchor="end" fill="{AMBER_SOFT}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700">GATE ACTIVE</text>
+    <text x="40" y="226" fill="{TEXT_MUTED}" font-family="{FONT_MONO}" font-size="10.5">WORKFLOW PATTERN · ILLUSTRATIVE</text>
   </g>
 </svg>
 """
@@ -245,8 +244,8 @@ def make_about() -> str:
     <text x="0" y="54" fill="{TEXT_HI}" font-family="{FONT_SANS}" font-size="18.5" font-weight="600">I build deterministic, evidence-grounded AI systems that survive real operational scrutiny.</text>
 
     <text x="0" y="94" fill="{TEXT_MID}" font-family="{FONT_SANS}" font-size="15.5">My background combines strategic procurement, supply-chain economics, and hands-on systems engineering.</text>
-    <text x="0" y="120" fill="{TEXT_MID}" font-family="{FONT_SANS}" font-size="15.5">Rather than shipping unverified demos, I turn complex operational workflows — vendor analytics, reconciliation,</text>
-    <text x="0" y="146" fill="{TEXT_MID}" font-family="{FONT_SANS}" font-size="15.5">code evaluation, and decision support — into auditable, local-first software with hard safety boundaries.</text>
+    <text x="0" y="120" fill="{TEXT_MID}" font-family="{FONT_SANS}" font-size="15.5">I build local-first operational tools — vendor analytics, invoice reconciliation, code verification gates,</text>
+    <text x="0" y="146" fill="{TEXT_MID}" font-family="{FONT_SANS}" font-size="15.5">and decision support — prioritizing auditable checks and explicit safety boundaries.</text>
 
     <line x1="0" y1="174" x2="780" y2="174" stroke="{BORDER_SUB}" stroke-width="1"/>
 
@@ -285,9 +284,9 @@ def make_principles() -> str:
             "01",
             "Models Propose, Gates Decide",
             AMBER,
-            "LLMs generate plans and diffs; deterministic",
-            "seals, schemas, and automated checks hold",
-            "sole authority over what actually ships.",
+            "Workflow: models propose diffs in isolated",
+            "bwrap sandboxes; deterministic checks and an",
+            "independent evaluator review before merge.",
         ),
         (
             "02",
@@ -301,9 +300,9 @@ def make_principles() -> str:
             "03",
             "Reversible Delivery &amp; Evidence Receipts",
             SKY,
-            "Every change lands with machine-verifiable",
-            "receipts, checksums, and a one-command undo",
-            "path — never unverified claims.",
+            "Target standard: land changes with machine-",
+            "verifiable receipts, checksums, and one-command",
+            "rollback rather than unverified claims.",
         ),
     ]
 
@@ -356,7 +355,7 @@ def make_focus() -> str:
             "ACTIVE TRACK 03",
             SKY,
             "Deterministic Verification & Lightweight Developer Tooling",
-            "Shipping zero-bloat single-file browser utilities, release gates, reverse-engineering harnesses, and compact local LLM benchmarks.",
+            "Shipping zero-bloat single-file browser utilities and release gates.",
         ),
     ]
 
@@ -461,7 +460,7 @@ def make_stack() -> str:
             [
                 ("Bubblewrap (bwrap)", "Unprivileged execution sandboxes"),
                 ("Playwright", "Deterministic UI & browser verification"),
-                ("GitHub Actions", "Automated stats & CI verification"),
+                ("GitHub Actions", "CI verification workflows"),
                 ("Evidence Receipts", "Checksums, manifests & clean undo"),
             ],
         ),
@@ -534,7 +533,7 @@ def make_footer() -> str:
 
   <text x="600" y="64" text-anchor="middle" fill="{TEXT_HI}" font-family="{FONT_SANS}" font-size="22" font-weight="700" letter-spacing="0.2">Models propose. Deterministic gates decide.</text>
   <text x="600" y="94" text-anchor="middle" fill="{TEXT_MUTED}" font-family="{FONT_MONO}" font-size="11.5" letter-spacing="1.0">OSMAN VAROL  ·  BELGIUM  ·  LOCAL-FIRST AGENTIC SYSTEMS &amp; OPERATIONAL INTELLIGENCE</text>
-  <text x="600" y="120" text-anchor="middle" fill="{TEXT_DIM}" font-family="{FONT_MONO}" font-size="10">SELF-HOSTED SVG ARCHITECTURE · NIGHTLY GITHUB ACTIONS TELEMETRY · ZERO EXTERNAL WIDGET DEPENDENCIES</text>
+  <text x="600" y="120" text-anchor="middle" fill="{TEXT_DIM}" font-family="{FONT_MONO}" font-size="10">SELF-HOSTED SVG ARCHITECTURE · ZERO EXTERNAL WIDGET DEPENDENCIES</text>
 </svg>
 """
 
@@ -559,12 +558,6 @@ def main() -> int:
         '<line x1="7.5" y1="11" x2="7.5" y2="17" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>'
         '<path d="M11.5 17v-6m0 2c0-1.4 1.1-2.2 2.4-2.2 1.4 0 2.3.9 2.3 2.4V17" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>'
     )
-    icon_cv = (
-        '<rect x="4" y="2" width="16" height="20" rx="2.5" fill="none" stroke="#f59e0b" stroke-width="1.8"/>'
-        '<line x1="8" y1="8" x2="16" y2="8" stroke="#fbbf24" stroke-width="1.7" stroke-linecap="round"/>'
-        '<line x1="8" y1="12" x2="16" y2="12" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>'
-        '<line x1="8" y1="16" x2="13" y2="16" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>'
-    )
     icon_mail = (
         '<rect x="2" y="4.5" width="20" height="15" rx="2.5" fill="none" stroke="#10b981" stroke-width="1.8"/>'
         '<path d="M3.5 6.5 L12 13 L20.5 6.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -574,13 +567,12 @@ def main() -> int:
         "banner.svg": make_banner(),
         "btn-github.svg": make_button("GitHub", "@osmanvarolus-art", AMBER, icon_github, "GitHub profile"),
         "btn-linkedin.svg": make_button("LinkedIn", "/in/osman-varol", SKY, icon_linkedin, "LinkedIn profile"),
-        "btn-cv.svg": make_button("Interactive CV", "osmanvarolus-art/cv-en", AMBER_SOFT, icon_cv, "Interactive CV"),
         "btn-mail.svg": make_button("Email", "osmanvarol@protonmail", EMERALD, icon_mail, "Email Osman Varol"),
         "divider.svg": make_divider(),
         "h-about.svg": make_section_header("01", "About", "EXECUTIVE PROFILE & PRINCIPLES", AMBER),
         "h-focus.svg": make_section_header("02", "Current Focus", "ACTIVE ENGINEERING TRACKS", EMERALD),
-        "h-projects.svg": make_section_header("03", "Selected Open Source", "6 PUBLIC FLAGSHIP REPOSITORIES", AMBER),
-        "h-activity.svg": make_section_header("04", "Live GitHub Activity", "NIGHTLY ACTIONS · ZERO 3RD-PARTY", EMERALD),
+        "h-projects.svg": make_section_header("03", "Selected Public Repositories", "4 ORIGINAL · SOURCE-VISIBLE OR MIT", AMBER),
+        "h-activity.svg": make_section_header("04", "GitHub Activity Snapshot", "GENERATED 2026-12-02 · ZERO 3RD-PARTY", EMERALD),
         "h-stack.svg": make_section_header("05", "Engineering Toolbox", "SYSTEMS · SANDBOXES · ANALYTICS", SKY),
         "h-connect.svg": make_section_header("06", "Connect", "BELGIUM · DIRECT CHANNELS", AMBER),
         "about.svg": make_about(),
@@ -623,8 +615,8 @@ def main() -> int:
             SKY,
             [
                 "Single-file browser GitHub issue and PR",
-                "triage engine that runs in under a second",
-                "and learns from your corrections.",
+                "triage tool (<1 s on WebGPU, slower on CPU)",
+                "that adapts to corrections.",
             ],
             ["single-file", "zero-server"],
         ),
@@ -636,39 +628,11 @@ def main() -> int:
             AMBER,
             AMBER_SOFT,
             [
-                "Founder research and decision engine",
-                "grounded in real outcomes, scoring",
-                "hypotheses against live evidence.",
+                "Local founder research and idea-scoring",
+                "tool designed to track shipped vs. abandoned",
+                "outcomes (calibration in progress).",
             ],
             ["research", "outcomes"],
-        ),
-        "card-ov-rea.svg": make_project_card(
-            "ovrea",
-            "ov-rea",
-            "AGENTIC REVERSE ENG",
-            "TypeScript",
-            SKY,
-            EMERALD,
-            [
-                "Reverse-engineer apps, packaged bundles,",
-                "and native binaries with structured agent",
-                "workflows and runtime inspection.",
-            ],
-            ["agents", "analysis"],
-        ),
-        "card-smolmaxxing.svg": make_project_card(
-            "smol",
-            "smolmaxxing",
-            "COMPACT LOCAL LLMS",
-            "C",
-            "#94a3b8",
-            SKY,
-            [
-                "Running capable language models on the",
-                "smallest possible local hardware with",
-                "tight memory and latency budgets.",
-            ],
-            ["edge-llm", "efficiency"],
         ),
         "stack.svg": make_stack(),
         "footer.svg": make_footer(),

@@ -57,9 +57,17 @@
     "2026-11-30": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
     }
   },
-  "public_original_count": 10,
+  "public_original_count": 12,
   "repos": {
     "Compacter": {
       "2026-11-17": {
@@ -115,6 +123,10 @@
         "uniques": 0
       },
       "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
         "count": 0,
         "uniques": 0
       }
@@ -175,6 +187,10 @@
       "2026-11-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "Micro-SaaS-Ideation-Dashboard": {
@@ -233,6 +249,10 @@
       "2026-11-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "agent-release-gate": {
@@ -289,6 +309,10 @@
         "uniques": 0
       },
       "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
         "count": 0,
         "uniques": 0
       }
@@ -407,6 +431,10 @@
       "2026-11-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "issue-sieve": {
@@ -463,6 +491,10 @@
         "uniques": 0
       },
       "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
         "count": 0,
         "uniques": 0
       }
@@ -523,6 +555,10 @@
       "2026-11-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "myjobseeker-free": {
@@ -579,6 +615,10 @@
         "uniques": 0
       },
       "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
         "count": 0,
         "uniques": 0
       }
@@ -639,15 +679,135 @@
       "2026-11-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "north-star-hq-3d": {
+      "2026-11-19": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-20": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-21": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-22": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-24": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
+      }
+    },
+    "osmanvarolus-art": {
+      "2026-11-19": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-20": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-21": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-22": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-24": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-25": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-26": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
-  "repos_accessible": 10,
+  "repos_accessible": 12,
   "schema_version": 1,
   "status": "live",
   "tracking_started": "2026-11-17",
-  "updated_utc": "2026-12-02T00:22:19Z",
+  "updated_utc": "2026-12-02T15:54:55Z",
   "username": "osmanvarolus-art",
-  "window_14d_uniques": 3,
-  "window_14d_views": 4
+  "window_14d_uniques": 1,
+  "window_14d_views": 1
 }

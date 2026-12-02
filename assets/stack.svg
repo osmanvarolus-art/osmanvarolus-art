@@ -36,7 +36,7 @@
     <text x="40" y="142" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Deterministic UI &amp; browser verification</text>    <rect x="14" y="160" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
     <circle cx="28" cy="183" r="3.5" fill="#10b981"/>
     <text x="40" y="179" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">GitHub Actions</text>
-    <text x="40" y="196" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Automated stats &amp; CI verification</text>    <rect x="14" y="214" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
+    <text x="40" y="196" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">CI verification workflows</text>    <rect x="14" y="214" width="342" height="46" rx="8" fill="#0d141d" stroke="#1f2d3f" stroke-width="1"/>
     <circle cx="28" cy="237" r="3.5" fill="#10b981"/>
     <text x="40" y="233" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Evidence Receipts</text>
     <text x="40" y="250" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10">Checksums, manifests &amp; clean undo</text>

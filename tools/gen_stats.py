@@ -354,8 +354,8 @@ def render_stats_svg(
   </defs>
   <rect x="1" y="1" width="1198" height="154" rx="14" fill="url(#bg-stats)" stroke="#243244" stroke-width="1.2"/>
   <circle cx="38" cy="28" r="4.5" fill="#10b981"/>
-  <text x="52" y="32" fill="#e2e8f0" font-family="{FONT_MONO}" font-size="12" font-weight="600" letter-spacing="1.1">PUBLIC GITHUB TELEMETRY · @{esc(username)}</text>
-  <text x="1168" y="32" text-anchor="end" fill="#64748b" font-family="{FONT_MONO}" font-size="10.5">UPDATED {esc(gen_utc)} · SELF-HOSTED ACTIONS</text>
+  <text x="52" y="32" fill="#e2e8f0" font-family="{FONT_MONO}" font-size="12" font-weight="600" letter-spacing="1.1">PUBLIC GITHUB SNAPSHOT · @{esc(username)}</text>
+  <text x="1168" y="32" text-anchor="end" fill="#64748b" font-family="{FONT_MONO}" font-size="10.5">SNAPSHOT GENERATED {esc(gen_utc)}</text>
 {"".join(chunks)}
 </svg>
 """
@@ -372,7 +372,7 @@ def render_views_svg(
     original_n = sum(1 for r in repos if not r.get("fork"))
 
     if status == "live":
-        pill_text = f"LIVE TRAFFIC LEDGER · {traffic['repos_accessible']} PUBLIC REPOS"
+        pill_text = f"TRAFFIC SNAPSHOT · {traffic['repos_accessible']} PUBLIC REPOS"
         pill_color = "#10b981"
         m1_lbl, m1_val, m1_sub = "CUMULATIVE VIEWS", str(traffic["cumulative_views"]), f"since {traffic['tracking_started']}"
         m2_lbl, m2_val, m2_sub = "UNIQUE VISITORS", str(traffic["cumulative_uniques"]), "deduplicated daily buckets"

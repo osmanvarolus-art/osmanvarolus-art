@@ -14,8 +14,8 @@
     <text x="0" y="54" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">I build deterministic, evidence-grounded AI systems that survive real operational scrutiny.</text>
 
     <text x="0" y="94" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5">My background combines strategic procurement, supply-chain economics, and hands-on systems engineering.</text>
-    <text x="0" y="120" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5">Rather than shipping unverified demos, I turn complex operational workflows — vendor analytics, reconciliation,</text>
-    <text x="0" y="146" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5">code evaluation, and decision support — into auditable, local-first software with hard safety boundaries.</text>
+    <text x="0" y="120" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5">I build local-first operational tools — vendor analytics, invoice reconciliation, code verification gates,</text>
+    <text x="0" y="146" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15.5">and decision support — prioritizing auditable checks and explicit safety boundaries.</text>
 
     <line x1="0" y1="174" x2="780" y2="174" stroke="#1e2a39" stroke-width="1"/>
 

@@ -7,14 +7,14 @@
   </defs>
   <rect x="1" y="1" width="1198" height="154" rx="14" fill="url(#bg-stats)" stroke="#243244" stroke-width="1.2"/>
   <circle cx="38" cy="28" r="4.5" fill="#10b981"/>
-  <text x="52" y="32" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.1">PUBLIC GITHUB TELEMETRY · @osmanvarolus-art</text>
-  <text x="1168" y="32" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">UPDATED 2026-12-02 00:22 UTC · SELF-HOSTED ACTIONS</text>
+  <text x="52" y="32" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.1">PUBLIC GITHUB SNAPSHOT · @osmanvarolus-art</text>
+  <text x="1168" y="32" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">SNAPSHOT GENERATED 2026-12-02 15:54 UTC</text>
   <g transform="translate(32, 52)">
     <rect x="0" y="0" width="272" height="84" rx="10" fill="#131c27" stroke="#223042" stroke-width="1"/>
     <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#f59e0b"/>
     <text x="16" y="24" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PUBLIC REPOS</text>
-    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">30</text>
-    <text x="16" y="73" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">10 original · 20 forks</text>
+    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">33</text>
+    <text x="16" y="73" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">12 original · 21 forks</text>
   </g>  <g transform="translate(320, 52)">
     <rect x="0" y="0" width="272" height="84" rx="10" fill="#131c27" stroke="#223042" stroke-width="1"/>
     <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#10b981"/>
@@ -25,13 +25,13 @@
     <rect x="0" y="0" width="272" height="84" rx="10" fill="#131c27" stroke="#223042" stroke-width="1"/>
     <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#38bdf8"/>
     <text x="16" y="24" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">12M COMMITS</text>
-    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">44</text>
-    <text x="16" y="73" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">2 PRs · 1 issues (12m)</text>
+    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">46</text>
+    <text x="16" y="73" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">3 PRs · 1 issues (12m)</text>
   </g>  <g transform="translate(896, 52)">
     <rect x="0" y="0" width="272" height="84" rx="10" fill="#131c27" stroke="#223042" stroke-width="1"/>
     <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#a78bfa"/>
     <text x="16" y="24" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">FOLLOWERS</text>
-    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">1</text>
+    <text x="16" y="55" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">2</text>
     <text x="16" y="73" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">active on GitHub since 2025-10</text>
   </g>
 </svg>

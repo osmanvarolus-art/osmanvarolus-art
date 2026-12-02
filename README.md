@@ -6,7 +6,6 @@
 
 <a href="https://github.com/osmanvarolus-art"><img src="assets/btn-github.svg" height="46" alt="GitHub — @osmanvarolus-art" /></a>
 <a href="https://www.linkedin.com/in/osman-varol"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn — Osman Varol" /></a>
-<a href="https://osmanvarolus-art.github.io/cv-en/"><img src="assets/btn-cv.svg" height="46" alt="Interactive CV (English)" /></a>
 <a href="mailto:osmanvarol@protonmail.com"><img src="assets/btn-mail.svg" height="46" alt="Email Osman Varol" /></a>
 
 </div>
@@ -29,25 +28,23 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/h-projects.svg" width="100%" alt="03 Selected Open Source" />
+<img src="assets/h-projects.svg" width="100%" alt="03 Selected Public Repositories" />
 
 <div align="center">
 
-<a href="https://github.com/osmanvarolus-art/agent-release-gate"><img src="assets/card-agent-release-gate.svg" width="32%" alt="agent-release-gate — Independent bwrap-sandboxed verification and test-integrity auditing for AI-assisted code" /></a>
-<a href="https://github.com/osmanvarolus-art/myjobseeker-free"><img src="assets/card-myjobseeker-free.svg" width="32%" alt="myjobseeker-free — Local evidence-grounded job application and CV/cover-letter studio" /></a>
-<a href="https://github.com/osmanvarolus-art/issue-sieve"><img src="assets/card-issue-sieve.svg" width="32%" alt="issue-sieve — Single-file browser GitHub issue and PR triage engine that learns from corrections" /></a>
+<a href="https://github.com/osmanvarolus-art/agent-release-gate"><img src="assets/card-agent-release-gate.svg" width="48%" alt="agent-release-gate — Independent bwrap-sandboxed verification and test-integrity auditing for AI-assisted code" /></a>
+<a href="https://github.com/osmanvarolus-art/myjobseeker-free"><img src="assets/card-myjobseeker-free.svg" width="48%" alt="myjobseeker-free — Local evidence-grounded job application and CV/cover-letter studio" /></a>
 
 <br/>
 
-<a href="https://github.com/osmanvarolus-art/IdeaForge-public"><img src="assets/card-ideaforge-public.svg" width="32%" alt="IdeaForge-public — Founder research and decision engine grounded in real outcomes" /></a>
-<a href="https://github.com/osmanvarolus-art/ov-rea"><img src="assets/card-ov-rea.svg" width="32%" alt="ov-rea — Reverse-engineer apps, bundles, and binaries with agents" /></a>
-<a href="https://github.com/osmanvarolus-art/smolmaxxing"><img src="assets/card-smolmaxxing.svg" width="32%" alt="smolmaxxing — Running capable LLMs on the smallest possible local hardware" /></a>
+<a href="https://github.com/osmanvarolus-art/issue-sieve"><img src="assets/card-issue-sieve.svg" width="48%" alt="issue-sieve — Single-file browser GitHub issue and PR triage tool (under 1 s on WebGPU, slower on CPU) that adapts to corrections" /></a>
+<a href="https://github.com/osmanvarolus-art/IdeaForge-public"><img src="assets/card-ideaforge-public.svg" width="48%" alt="IdeaForge-public — Local founder research and idea-scoring tool designed to track shipped vs. abandoned outcomes (calibration in progress)" /></a>
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/h-activity.svg" width="100%" alt="04 Live GitHub Activity" />
+<img src="assets/h-activity.svg" width="100%" alt="04 GitHub Activity Snapshot" />
 
 <img src="assets/generated/stats.svg" width="100%" alt="Public GitHub activity metrics" />
 
@@ -81,7 +78,6 @@
 
 <a href="https://github.com/osmanvarolus-art"><img src="assets/btn-github.svg" height="46" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/osman-varol"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
-<a href="https://osmanvarolus-art.github.io/cv-en/"><img src="assets/btn-cv.svg" height="46" alt="Interactive CV" /></a>
 <a href="mailto:osmanvarol@protonmail.com"><img src="assets/btn-mail.svg" height="46" alt="Email" /></a>
 
 <br/><br/>
